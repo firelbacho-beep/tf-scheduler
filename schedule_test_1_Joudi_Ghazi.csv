@@ -1,0 +1,10 @@
+TimeSlot,Station,Discipline,AthleteID,Athlete,Country,PR
+0,LJ1,LJ,0,Anna Test,Sweden,5.2
+1,LJ1,TJ,0,Anna Test,Sweden,11.5
+2,HJ1,HJ,0,Anna Test,Sweden,1.6
+3,PV1,PV,0,Anna Test,Sweden,2.5
+4,TRACK,100m,0,Anna Test,Sweden,12.5
+5,TRACK,200m,0,Anna Test,Sweden,25.5
+6,TRACK,400m,0,Anna Test,Sweden,58.0
+7,TRACK,800m,0,Anna Test,Sweden,130.0
+8,TRACK,1600m,0,Anna Test,Sweden,290.0
